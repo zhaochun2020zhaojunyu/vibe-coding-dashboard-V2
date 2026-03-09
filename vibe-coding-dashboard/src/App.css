@@ -1,0 +1,56 @@
+/* App-specific styles - Glassmorphism Edition */
+
+/* Smooth transitions */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Chart canvas optimization */
+canvas {
+  display: block;
+}
+
+/* Prevent layout shift during animation */
+.glass-card,
+.glass-chart-container {
+  will-change: transform, box-shadow;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .glass-title {
+    font-size: 1.75rem;
+  }
+  
+  .glass-header {
+    padding: 2rem 1.25rem 1.5rem;
+  }
+  
+  .glass-toggle-group {
+    flex-wrap: wrap;
+  }
+  
+  .glass-toggle-item {
+    flex: 1;
+    min-width: 60px;
+  }
+}
+
+/* Focus styles for accessibility */
+button:focus-visible,
+[role="tab"]:focus-visible {
+  outline: 2px solid #EAB308;
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+/* Glass card loading animation */
+@keyframes glassShine {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
